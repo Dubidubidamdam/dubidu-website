@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dubidu — Shadow Teacher Terverifikasi untuk Anak Berkebutuhan Khusus</title>
+  <meta name="description" content="Dubidu mempertemukan orang tua anak berkebutuhan khusus dengan shadow teacher terverifikasi lewat smart matching, lengkap dengan pemantauan tumbuh kembang, konsultasi psikolog, dan komunitas." />
+  <meta name="theme-color" content="#0F2440" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dubidu — Pendamping Tepat untuk Si Kecil" />
+  <meta property="og:description" content="Temukan shadow teacher terverifikasi yang cocok dengan kebutuhan anak. Download aplikasi Dubidu sekarang." />
+  <meta property="og:image" content="assets/logo-transparent.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Lato:wght@400;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <noscript><style>.reveal,.slide__text>*{opacity:1!important;transform:none!important}.slide{opacity:0}.slide:first-child{opacity:1;visibility:visible}.bar__track i{width:var(--w)}</style></noscript>
+</head>
+<body data-page="home">
+<!-- ===== Ikon (dipakai ulang lewat <use href="#i-...">) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-puzzle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3a2 2 0 1 1 4 0h3v3a2 2 0 1 1 0 4v3h-3a2 2 0 1 0-4 0H4v-3a2 2 0 1 0 0-4z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.4 4.2 18.4 4.5 18.4 4.5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></symbol>
+    <symbol id="i-android" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22a11.5 11.5 0 00-9.84 0L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.5 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1.1-2.8-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Langsung ke konten</a>
+
+<!-- ===== Bar pengumuman ===== -->
+<div class="announce" id="announce">
+  <div class="container announce__inner">
+    <span>✨ <b>Dubidu Plus</b> — hemat <b>17%</b> dengan paket tahunan. Skip tanpa batas & diskon konsultasi 20%.</span>
+    <a href="#plus">Lihat paket</a>
+  </div>
+  <button class="announce__close" id="announceClose" aria-label="Tutup pengumuman">×</button>
+</div>
+
+<!-- ===== Navbar ===== -->
+<header class="nav" id="nav">
+  <div class="container nav__pill">
+    <a href="index.html" class="brand" aria-label="Dubidu beranda"><img src="assets/logo.webp" alt="" width="40" height="40" /><span>Dubidu</span></a>
+    <nav class="nav__menu" id="navMenu" aria-label="Menu utama">
+      <ul class="menu">
+        <li class="has-dd">
+          <button type="button" aria-expanded="false">Layanan <svg class="chev"><use href="#i-chev"/></svg></button>
+          <div class="dropdown">
+            <a class="dd-item" href="index.html#layanan"><span class="ico ico--sm ico--b"><svg><use href="#i-puzzle"/></svg></span><span><b>Cari Shadow Teacher</b><small>Smart matching sesuai kebutuhan anak</small></span></a>
+            <a class="dd-item" href="index.html#layanan"><span class="ico ico--sm ico--r"><svg><use href="#i-video"/></svg></span><span><b>Konsultasi Psikolog</b><small>Sesi video call & hasil observasi</small></span></a>
+            <a class="dd-item" href="index.html#layanan"><span class="ico ico--sm ico--y"><svg><use href="#i-chart"/></svg></span><span><b>Pantau Tumbuh Kembang</b><small>Progress journal & report card</small></span></a>
+            <a class="dd-item" href="index.html#layanan"><span class="ico ico--sm ico--g"><svg><use href="#i-users"/></svg></span><span><b>Komunitas</b><small>Ruang berbagi sesama orang tua</small></span></a>
+            <a class="dd-item" href="index.html#layanan"><span class="ico ico--sm ico--b"><svg><use href="#i-file"/></svg></span><span><b>Kontrak & Pembayaran</b><small>QRIS / transfer, tercatat rapi</small></span></a>
+            <a class="dd-item" href="index.html#plus"><span class="ico ico--sm ico--y"><svg><use href="#i-heart"/></svg></span><span><b>Dubidu Plus</b><small>Fitur lebih leluasa</small></span></a>
+          </div>
+        </li>
+        <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+        <li><a href="mitra.html">Jadi Mitra</a></li>
+        <li><a href="tentang.html">Tentang Kami</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <a href="mitra.html" class="btn btn--outline btn--sm">Gabung Mitra</a>
+      <a href="#download" class="btn btn--accent btn--sm" data-download>Download App</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ===== HERO SLIDER ===== -->
+  <section class="hero" aria-roledescription="carousel" aria-label="Sorotan Dubidu">
+    <div class="hero__dots-bg"></div>
+    <div class="container slides" id="slides">
+      <!-- Slide 1 -->
+      <div class="slide is-active" role="group" aria-roledescription="slide" aria-label="1 dari 3">
+        <div class="slide__text">
+          <span class="tag"><i>Baru</i> Smart matching untuk anak berkebutuhan khusus</span>
+          <h1>Setiap anak layak mendapat <span class="grad-text">pendamping yang tepat</span></h1>
+          <p class="lead">Dubidu mempertemukan orang tua dengan shadow teacher terverifikasi — dicocokkan berdasarkan kebutuhan si kecil, bukan sekadar lokasi.</p>
+          <div class="slide__cta">
+            <a href="#download" class="btn btn--accent btn--lg" data-download><svg><use href="#i-down"/></svg> Download Aplikasi</a>
+            <a href="#layanan" class="btn btn--glass btn--lg">Jelajahi Layanan</a>
+          </div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="arch"><img src="assets/photo-parent.webp" alt="" width="736" height="450" /></div>
+          <div class="glass-card pos-tl"><span class="ico ico--g"><svg><use href="#i-shield"/></svg></span><div><b>Terverifikasi</b><small>Identitas · Sertifikat · Observasi</small></div></div>
+          <div class="glass-card pos-br"><img src="assets/av-ayas.webp" alt="" /><div><b>Cocok untuk Raka</b><small>Speech Delay · Sensori</small></div><span class="score">92%</span></div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 dari 3">
+        <div class="slide__text">
+          <span class="tag"><i>Psikolog</i> Konsultasi langsung dari aplikasi</span>
+          <h2>Pantau tumbuh kembang si kecil <span class="grad-text">bersama ahlinya</span></h2>
+          <p class="lead">Progress journal, growth timeline, dan report card — ditambah konsultasi psikolog mitra lewat video call kapan pun dibutuhkan.</p>
+          <div class="slide__cta">
+            <a href="#download" class="btn btn--accent btn--lg" data-download><svg><use href="#i-down"/></svg> Download Aplikasi</a>
+            <a href="#cara-kerja" class="btn btn--glass btn--lg">Lihat Cara Kerja</a>
+          </div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="arch"><img src="assets/photo-kids.webp" alt="" width="736" height="450" /></div>
+          <div class="glass-card pos-tr"><span class="ico ico--y"><svg><use href="#i-chart"/></svg></span><div><b>Growth Timeline</b><small>Komunikasi naik ke level 3</small></div></div>
+          <div class="glass-card pos-bl"><img src="assets/av-amanda.webp" alt="" /><div><b>Sesi dengan Psikolog</b><small>Kamis · 10.00 WIB</small></div></div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 dari 3">
+        <div class="slide__text">
+          <span class="tag"><i>Plus</i> Paket tahunan lebih hemat</span>
+          <h2>Lebih leluasa dengan <span class="grad-text">Dubidu Plus</span></h2>
+          <p class="lead">Skip tanpa batas, chat banyak pendamping, kelola lebih dari satu anak, dan diskon konsultasi psikolog 20%.</p>
+          <div class="promo-chips">
+            <div class="promo-chip">Orang tua mulai <b>Rp59.000</b>/bln</div>
+            <div class="promo-chip">Teacher mulai <b>Rp49.000</b>/bln</div>
+          </div>
+          <div class="slide__cta">
+            <a href="#plus" class="btn btn--accent btn--lg">Lihat Paket Plus</a>
+          </div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="arch arch--blue"><img src="assets/bear-girl.webp" alt="" width="640" height="640" /></div>
+          <div class="glass-card pos-tl"><span class="ico ico--b"><svg><use href="#i-heart"/></svg></span><div><b>Hemat 17%</b><small>dengan paket tahunan</small></div></div>
+          <div class="glass-card pos-br"><div><small>Dubidu Plus</small><span class="price-tag">Rp590rb/thn</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-ui">
+      <div class="container">
+        <div class="dots" id="dots" role="tablist" aria-label="Pilih slide"></div>
+        <div class="arrows">
+          <button type="button" id="prev" aria-label="Slide sebelumnya"><svg><use href="#i-left"/></svg></button>
+          <button type="button" id="next" aria-label="Slide berikutnya"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats" aria-label="Dubidu dalam angka">
+    <div class="container">
+      <div class="stats__card reveal">
+        <div class="stat"><b>3 Lapis</b><span>verifikasi untuk setiap shadow teacher</span></div>
+        <div class="stat"><b>7 Bidang</b><span>kebutuhan anak yang dicocokkan</span></div>
+        <div class="stat"><b>3 Peran</b><span>orang tua, teacher & psikolog terhubung</span></div>
+        <div class="stat"><b>100%</b><span>teacher di hasil pencarian sudah terverifikasi</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LAYANAN ===== -->
+  <section class="section" id="layanan">
+    <div class="container">
+      <div class="head reveal">
+        <span class="eyebrow">Layanan Dubidu</span>
+        <h2>Satu aplikasi untuk seluruh perjalanan <span class="text-blue">pendampingan si kecil</span></h2>
+        <p>Dari mencari pendamping hingga memantau perkembangan — semua terhubung dalam satu tempat yang aman.</p>
+      </div>
+      <div class="services">
+        <article class="service reveal"><span class="ico ico--b"><svg><use href="#i-puzzle"/></svg></span><h3>Cari Shadow Teacher</h3><p>Smart matching mencocokkan kebutuhan anak dengan keahlian teacher, lengkap dengan alasan “Kenapa cocok?”.</p><a class="link-arrow" href="#matching">Pelajari matching</a></article>
+        <article class="service reveal reveal-d1"><span class="ico ico--r"><svg><use href="#i-video"/></svg></span><h3>Konsultasi Psikolog</h3><p>Pilih jadwal psikolog mitra, konsultasi lewat video call, dan terima hasil observasi di aplikasi.</p><a class="link-arrow" href="#download" data-download>Mulai konsultasi</a></article>
+        <article class="service reveal reveal-d2"><span class="ico ico--y"><svg><use href="#i-chart"/></svg></span><h3>Pantau Tumbuh Kembang</h3><p>Progress journal harian, growth timeline, dan report card untuk melihat kemajuan dari waktu ke waktu.</p><a class="link-arrow" href="#cara-kerja">Lihat caranya</a></article>
+        <article class="service reveal"><span class="ico ico--g"><svg><use href="#i-shield"/></svg></span><h3>Verifikasi Berjenjang</h3><p>Identitas, sertifikat, interview psikolog, hingga penetapan level keahlian sebelum teacher bisa ditemukan.</p><a class="link-arrow" href="mitra.html#verifikasi">Alur verifikasi</a></article>
+        <article class="service reveal reveal-d1"><span class="ico ico--b"><svg><use href="#i-file"/></svg></span><h3>Kontrak & Pembayaran</h3><p>Kontrak pendampingan yang jelas, bayar lewat QRIS atau transfer bank, dan semua riwayat tercatat.</p><a class="link-arrow" href="#faq">Metode pembayaran</a></article>
+        <article class="service reveal reveal-d2"><span class="ico ico--g"><svg><use href="#i-users"/></svg></span><h3>Komunitas & Doobie</h3><p>Berbagi cerita dengan sesama orang tua, dan tanya apa saja ke Doobie — asisten ramah di dalam aplikasi.</p><a class="link-arrow" href="#download" data-download>Gabung komunitas</a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SMART MATCHING ===== -->
+  <section class="section section--sky" id="matching">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">Smart Matching</span>
+        <h2>Rekomendasi yang transparan, bukan sekadar <span class="text-blue">tebakan</span></h2>
+        <p class="lead-2">Skor kecocokan dihitung dari data nyata dan setiap rekomendasi menampilkan alasannya — jadi orang tua bisa menilai sendiri.</p>
+        <ul class="checks">
+          <li><span class="ico ico--sm ico--b"><svg><use href="#i-puzzle"/></svg></span><div><b>Berbasis kebutuhan anak</b><small>Diambil dari profil & diagnosis, dipetakan ke 7 bidang kebutuhan.</small></div></li>
+          <li><span class="ico ico--sm ico--g"><svg><use href="#i-shield"/></svg></span><div><b>Keahlian bukan klaim sepihak</b><small>Dinilai bersama psikolog mitra dan ditetapkan tim Dubidu saat verifikasi.</small></div></li>
+          <li><span class="ico ico--sm ico--y"><svg><use href="#i-info"/></svg></span><div><b>Selalu ada “Kenapa cocok?”</b><small>Keahlian terkuat, jarak, dan rating ditampilkan di setiap kartu.</small></div></li>
+        </ul>
+      </div>
+      <div class="match-panel reveal reveal-d1">
+        <h3>Bobot skor kecocokan</h3>
+        <div class="bars">
+          <div class="bar"><div class="bar__label"><span>Kecocokan keahlian</span><b>75%</b></div><div class="bar__track"><i style="--w:75%"></i></div></div>
+          <div class="bar"><div class="bar__label"><span>Rating orang tua</span><b>15%</b></div><div class="bar__track"><i style="--w:15%"></i></div></div>
+          <div class="bar"><div class="bar__label"><span>Lokasi</span><b>10%</b></div><div class="bar__track"><i style="--w:10%"></i></div></div>
+        </div>
+        <div class="tcard">
+          <div class="tcard__top"><img src="assets/av-ayas.webp" alt="" /><div><b>Ayas</b><small>Shadow Teacher · Jakarta Selatan</small></div><span class="score">92%</span></div>
+          <div class="tcard__why"><b>Kenapa cocok?</b><ul><li>Kuat di Speech Delay & Sensori</li><li>Satu kota dengan kamu</li><li>Rating 4,9 dari orang tua</li></ul></div>
+        </div>
+        <small class="caption">*Ilustrasi tampilan kartu rekomendasi di aplikasi</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BIDANG KEBUTUHAN ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="head reveal">
+        <span class="eyebrow">Bidang Kebutuhan</span>
+        <h2>Apa pun kebutuhan si kecil, <span class="text-blue">ada pendamping yang siap</span></h2>
+        <p>Dubidu memetakan kebutuhan anak ke tujuh bidang agar pencocokan lebih tepat sasaran.</p>
+      </div>
+      <div class="carousel reveal">
+        <div class="track" id="needTrack" tabindex="0" aria-label="Daftar bidang kebutuhan, geser ke samping">
+          <article class="need"><span class="need__emoji">🗣️</span><h3>Speech Delay</h3><p>Stimulasi bicara dan pengembangan kosakata sesuai tahap usia.</p></article>
+          <article class="need"><span class="need__emoji">💬</span><h3>Komunikasi</h3><p>Membantu anak mengekspresikan keinginan dan memahami orang lain.</p></article>
+          <article class="need"><span class="need__emoji">🎯</span><h3>ADHD & Fokus</h3><p>Strategi menjaga fokus, rutinitas, dan pengelolaan energi di kelas.</p></article>
+          <article class="need"><span class="need__emoji">✋</span><h3>Sensori</h3><p>Pendampingan regulasi sensori agar anak nyaman beraktivitas.</p></article>
+          <article class="need"><span class="need__emoji">🤝</span><h3>Interaksi Sosial</h3><p>Belajar bermain, berbagi, dan berteman dengan teman sebaya.</p></article>
+          <article class="need"><span class="need__emoji">🧩</span><h3>Autisme</h3><p>Pendampingan terstruktur yang menghargai cara unik anak belajar.</p></article>
+          <article class="need"><span class="need__emoji">📚</span><h3>Akademik</h3><p>Mendampingi anak mengikuti pelajaran di sekolah inklusi.</p></article>
+        </div>
+        <div class="carousel__nav">
+          <button type="button" data-scroll="-1" aria-label="Geser ke kiri"><svg><use href="#i-left"/></svg></button>
+          <button type="button" data-scroll="1" aria-label="Geser ke kanan"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CARA KERJA ===== -->
+  <section class="section section--soft" id="cara-kerja">
+    <div class="container">
+      <div class="head reveal">
+        <span class="eyebrow">Cara Kerja</span>
+        <h2>Tiga langkah menuju pendamping yang tepat</h2>
+      </div>
+      <ol class="timeline">
+        <li class="tstep reveal"><div class="tstep__img"><img src="assets/step-matching.webp" alt="Ilustrasi pencocokan teacher" loading="lazy" /><span class="tstep__num">1</span></div><h3>Ceritakan kebutuhan si kecil</h3><p>Isi profil anak, lalu smart matching merekomendasikan shadow teacher paling sesuai.</p></li>
+        <li class="tstep reveal reveal-d1"><div class="tstep__img"><img src="assets/step-verified.webp" alt="Ilustrasi teacher terverifikasi" loading="lazy" /><span class="tstep__num">2</span></div><h3>Terhubung dengan tenang</h3><p>Bandingkan profil terverifikasi, chat, lalu sepakati kontrak pendampingan.</p></li>
+        <li class="tstep reveal reveal-d2"><div class="tstep__img"><img src="assets/step-progress.webp" alt="Ilustrasi pemantauan perkembangan" loading="lazy" /><span class="tstep__num">3</span></div><h3>Pantau setiap kemajuan</h3><p>Progress journal, growth timeline, dan report card menunjukkan perkembangan si kecil.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== APLIKASI ===== -->
+  <section class="section app-sec" id="download">
+    <div class="container app-grid">
+      <div class="app-copy reveal">
+        <span class="eyebrow">Aplikasi Dubidu</span>
+        <h2>Dubidu kini hadir <span class="text-blue">di genggamanmu</span></h2>
+        <p class="lead-2">Cari pendamping, konsultasi, dan pantau perkembangan si kecil langsung dari HP. Gratis untuk orang tua, shadow teacher, dan psikolog.</p>
+        <div class="qr-row">
+          <div class="qr-card" id="qrWrap"><div class="qr" id="qr" role="img" aria-label="Kode QR download Dubidu untuk Android"></div><small>Android</small></div>
+          <div class="qr-card qr-card--soon"><div><span>🍎</span><small>iOS segera hadir</small></div></div>
+        </div>
+        <div class="stores">
+          <a class="store" data-android href="#" target="_blank" rel="noopener"><svg style="color:#3DDC84"><use href="#i-android"/></svg><span><small>Download untuk</small><b>Android</b></span></a>
+          <a class="store store--soon" data-ios href="#"><svg><use href="#i-apple"/></svg><span><small>Segera hadir di</small><b>App Store</b></span></a>
+        </div>
+        <p class="hint" data-hint></p>
+      </div>
+      <div class="phones reveal reveal-d1" aria-hidden="true">
+        <!-- HP kiri: growth timeline -->
+        <div class="phone phone--left"><div class="phone__screen">
+          <div class="ps-status"><span>09.41</span><span>●●●</span></div>
+          <div class="ps-head"><small>Growth Timeline</small><b>Perkembangan Raka</b></div>
+          <div class="ps-body">
+            <div class="ps-card"><b>Komunikasi</b><small style="display:block;color:#5E6E86">6 bulan terakhir</small><div class="ps-chart"><i style="height:30%"></i><i style="height:42%"></i><i style="height:48%"></i><i style="height:60%"></i><i style="height:72%"></i><i style="height:86%"></i></div></div>
+            <div class="ps-card"><div class="ps-row"><span style="font-size:18px">📝</span><div><b>Progress Journal</b><small>Hari ini · oleh Ayas</small></div></div><span class="ps-chip ps-chip--g">Fokus meningkat</span><span class="ps-chip">Mau menyapa teman</span></div>
+            <div class="ps-card"><div class="ps-row"><span style="font-size:18px">📊</span><div><b>Report Card</b><small>Periode Oktober</small></div></div></div>
+          </div>
+          <div class="ps-tabs"><span>Beranda</span><span class="on">Progres</span><span>Chat</span><span>Profil</span></div>
+        </div></div>
+        <!-- HP tengah: beranda + rekomendasi -->
+        <div class="phone phone--center"><div class="phone__screen">
+          <div class="ps-status ps-blue"><span>09.41</span><span>●●●</span></div>
+          <div class="ps-head ps-blue"><small>Selamat pagi 👋</small><b>Bunda Devi</b></div>
+          <div class="ps-body" style="padding-top:10px">
+            <b>Rekomendasi untuk Raka</b>
+            <div class="ps-card"><div class="ps-row"><img src="assets/av-ayas.webp" alt="" /><div><b>Ayas</b><small>Jakarta Selatan · ⭐ 4,9</small></div><span class="ps-score">92%</span></div><span class="ps-chip">Speech Delay</span><span class="ps-chip ps-chip--g">Terverifikasi</span><span class="ps-btn">Connect</span></div>
+            <div class="ps-card"><div class="ps-row"><img src="assets/av-prasetyo.webp" alt="" /><div><b>Pras</b><small>Jakarta Timur · ⭐ 4,8</small></div><span class="ps-score">87%</span></div><span class="ps-chip">Sensori</span><span class="ps-chip ps-chip--y">Plus</span></div>
+            <div class="ps-card"><div class="ps-row"><img src="assets/av-maya.webp" alt="" /><div><b>Maya</b><small>Depok · ⭐ 4,8</small></div><span class="ps-score">81%</span></div></div>
+          </div>
+          <div class="ps-tabs"><span class="on">Beranda</span><span>Progres</span><span>Chat</span><span>Profil</span></div>
+        </div></div>
+        <!-- HP kanan: konsultasi psikolog -->
+        <div class="phone phone--right"><div class="phone__screen">
+          <div class="ps-status"><span>09.41</span><span>●●●</span></div>
+          <div class="ps-head"><small>Konsultasi</small><b>Pilih Jadwal</b></div>
+          <div class="ps-body">
+            <div class="ps-card"><div class="ps-row"><img src="assets/av-amanda.webp" alt="" /><div><b>Amanda, M.Psi.</b><small>Psikolog Anak</small></div></div></div>
+            <div class="ps-card"><b>Kamis, 28 Nov</b><div class="ps-slot"><span>09.00</span><span class="on">10.00</span><span>13.00</span><span>14.00</span><span>15.00</span><span>16.00</span></div></div>
+            <div class="ps-card"><div class="ps-row"><span style="font-size:18px">📹</span><div><b>Video call</b><small>60 menit · hasil observasi</small></div></div><span class="ps-btn">Bayar dengan QRIS</span></div>
+          </div>
+          <div class="ps-tabs"><span>Beranda</span><span class="on">Jadwal</span><span>Chat</span><span>Profil</span></div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MITRA ===== -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="head reveal">
+        <span class="eyebrow">Bergabung sebagai Mitra</span>
+        <h2>Tumbuh bersama Dubidu</h2>
+        <p>Kami membuka kesempatan bagi shadow teacher dan psikolog untuk menjangkau lebih banyak keluarga yang membutuhkan.</p>
+      </div>
+      <div class="banners">
+        <a href="mitra.html#teacher" class="banner banner--teacher reveal">
+          <img src="assets/photo-parent.webp" alt="" loading="lazy" />
+          <div><span class="pill-l">Untuk Shadow Teacher</span><h3>Temukan anak yang sesuai dengan keahlianmu</h3><p>Profil profesional terverifikasi, kontrak jelas, dan pencairan pendapatan yang mudah.</p><span class="btn btn--white btn--sm">Selengkapnya</span></div>
+        </a>
+        <a href="mitra.html#psikolog" class="banner banner--psy reveal reveal-d1">
+          <img src="assets/photo-kids.webp" alt="" loading="lazy" />
+          <div><span class="pill-l">Untuk Psikolog</span><h3>Jadilah psikolog mitra Dubidu</h3><p>Atur jadwal konsultasi sendiri, sesi lewat video call, dan bantu memastikan kualitas pendamping.</p><span class="btn btn--white btn--sm">Selengkapnya</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DUBIDU PLUS ===== -->
+  <section class="section" id="plus">
+    <div class="container">
+      <div class="head reveal">
+        <span class="eyebrow">Dubidu Plus</span>
+        <h2>Gratis untuk mulai, Plus untuk lebih leluasa</h2>
+        <div class="toggle" role="tablist" aria-label="Pilih peran">
+          <button role="tab" aria-selected="true" data-plan="parent">Orang Tua</button>
+          <button role="tab" aria-selected="false" data-plan="teacher">Shadow Teacher</button>
+        </div>
+      </div>
+      <div class="plans" data-for="parent">
+        <div class="plan reveal"><h3>Gratis</h3><p class="price">Rp0</p><p class="price-alt">selamanya</p><ul><li>5 skip teacher per hari</li><li>1 chat pendamping aktif</li><li>1 profil anak</li><li>Konsultasi psikolog</li></ul><a href="#download" class="btn btn--outline" data-download>Mulai Gratis</a></div>
+        <div class="plan plan--plus reveal reveal-d1"><span class="badge">Hemat 17%</span><h3>Plus</h3><p class="price">Rp59.000<small>/bulan</small></p><p class="price-alt">atau Rp590.000/tahun</p><ul><li>Skip tanpa batas</li><li>Chat banyak pendamping sekaligus</li><li>Kelola lebih dari 1 anak</li><li>Diskon konsultasi psikolog 20%</li></ul><a href="#download" class="btn btn--accent" data-download>Coba Dubidu Plus</a></div>
+      </div>
+      <div class="plans" data-for="teacher" hidden>
+        <div class="plan"><h3>Gratis</h3><p class="price">Rp0</p><p class="price-alt">selamanya</p><ul><li>5 skip anak per hari</li><li>Biaya platform 10%</li><li>Profil terverifikasi</li><li>Pencairan pendapatan</li></ul><a href="#download" class="btn btn--outline" data-download>Mulai Gratis</a></div>
+        <div class="plan plan--plus"><span class="badge">Hemat 17%</span><h3>Plus</h3><p class="price">Rp49.000<small>/bulan</small></p><p class="price-alt">atau Rp490.000/tahun</p><ul><li>Skip tanpa batas</li><li>Profil tampil lebih atas</li><li>Biaya platform turun jadi 5%</li><li>Badge Plus profesional</li></ul><a href="#download" class="btn btn--accent" data-download>Coba Dubidu Plus</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PENCAPAIAN ===== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="achv reveal">
+        <span class="achv__medal">🏆</span>
+        <div><h3>Finalis Inception Hackathon</h3><p>Dubidu terpilih sebagai finalis berkat solusi pendampingan anak berkebutuhan khusus yang terintegrasi.</p></div>
+        <a href="tentang.html#perjalanan" class="btn btn--outline btn--sm">Perjalanan kami</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="container faq-grid">
+      <div class="faq-side reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Pertanyaan yang sering diajukan</h2>
+        <p class="lead-2">Masih ada pertanyaan lain? Hubungi kami di <a class="text-blue" href="mailto:halo@dubidu.id">halo@dubidu.id</a>.</p>
+        <img src="assets/bear-wait.webp" alt="" loading="lazy" />
+      </div>
+      <div class="faq">
+        <details class="reveal" open><summary>Apa itu shadow teacher?</summary><p>Shadow teacher adalah pendamping yang membantu anak berkebutuhan khusus belajar dan beradaptasi — di sekolah, di rumah, maupun dalam aktivitas sehari-hari.</p></details>
+        <details class="reveal"><summary>Bagaimana Dubidu memastikan teacher terpercaya?</summary><p>Setiap teacher melewati verifikasi berjenjang: identitas, sertifikat, interview dengan psikolog mitra, hingga penetapan level keahlian oleh tim Dubidu. Hanya teacher terverifikasi yang muncul di hasil pencarian.</p></details>
+        <details class="reveal"><summary>Apakah Dubidu gratis?</summary><p>Ya, kamu bisa mulai menggunakan Dubidu secara gratis. Dubidu Plus tersedia bila kamu membutuhkan fitur tambahan, dan tidak diperpanjang otomatis.</p></details>
+        <details class="reveal"><summary>Metode pembayaran apa yang tersedia?</summary><p>Pembayaran bisa melalui QRIS (m-banking / e-wallet) atau transfer bank. Semua transaksi tercatat di riwayat transaksi aplikasi.</p></details>
+        <details class="reveal"><summary>Di perangkat apa Dubidu bisa digunakan?</summary><p>Aplikasi Dubidu saat ini tersedia untuk Android. Versi iOS sedang disiapkan. Website ini bisa dibuka dari perangkat apa pun.</p></details>
+        <details class="reveal"><summary>Bagaimana cara bergabung sebagai shadow teacher atau psikolog?</summary><p>Download aplikasi, pilih peran saat mendaftar, lalu lengkapi dokumen verifikasi. Info lengkap ada di halaman <a class="text-blue" href="mitra.html">Jadi Mitra</a>.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <h2>Mulai perjalanan si kecil bersama Dubidu hari ini</h2>
+          <p>Download gratis dan temukan pendamping yang memahami kebutuhan anakmu.</p>
+          <div class="stores" style="margin-top:24px">
+            <a class="store store--light" data-android href="#" target="_blank" rel="noopener"><svg style="color:#3DDC84"><use href="#i-android"/></svg><span><small>Download untuk</small><b>Android</b></span></a>
+            <a class="store store--light store--soon" data-ios href="#"><svg><use href="#i-apple"/></svg><span><small>Segera hadir di</small><b>App Store</b></span></a>
+          </div>
+        </div>
+        <img class="cta__art" src="assets/bear-fish.webp" alt="" loading="lazy" />
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="brand brand--light"><img src="assets/logo.webp" alt="" width="40" height="40" /><span>Dubidu</span></a>
+        <p>Platform yang mempertemukan orang tua anak berkebutuhan khusus dengan shadow teacher terverifikasi, psikolog, dan komunitas yang saling mendukung.</p>
+        <div class="socials">
+          <a href="mailto:halo@dubidu.id" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+          <a href="#" aria-label="Instagram" data-social="instagram"><svg><use href="#i-ig"/></svg></a>
+          <a href="https://github.com/joceline-sudigdo/Dubidu" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-gh"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col"><h4>Layanan</h4><a href="index.html#layanan">Cari Shadow Teacher</a><a href="index.html#layanan">Konsultasi Psikolog</a><a href="index.html#cara-kerja">Pantau Tumbuh Kembang</a><a href="index.html#plus">Dubidu Plus</a></div>
+      <div class="footer__col"><h4>Mitra</h4><a href="mitra.html#teacher">Jadi Shadow Teacher</a><a href="mitra.html#psikolog">Jadi Psikolog Mitra</a><a href="mitra.html#verifikasi">Alur Verifikasi</a><span>Untuk Sekolah <span class="soon">Soon</span></span></div>
+      <div class="footer__col"><h4>Perusahaan</h4><a href="tentang.html">Tentang Kami</a><a href="tentang.html#tim">Tim Kami</a><a href="index.html#faq">FAQ</a><a href="mailto:halo@dubidu.id">Hubungi Kami</a></div>
+    </div>
+    <div class="footer__mid">
+      <div><h4>Download aplikasi Dubidu</h4><p>Gratis untuk orang tua, shadow teacher, dan psikolog.</p></div>
+      <div class="stores">
+        <a class="store store--light" data-android href="#" target="_blank" rel="noopener"><svg style="color:#3DDC84"><use href="#i-android"/></svg><span><small>Download untuk</small><b>Android</b></span></a>
+        <a class="store store--light store--soon" data-ios href="#"><svg><use href="#i-apple"/></svg><span><small>Segera hadir di</small><b>App Store</b></span></a>
+      </div>
+    </div>
+    <div class="footer__bottom"><span>© <span data-year>2026</span> Dubidu. Dibuat dengan 💙 untuk setiap anak.</span><span>Untuk setiap keluarga di Indonesia</span></div>
+  </div>
+</footer>
+
+<!-- ===== Tab bar bawah (HP) ===== -->
+<nav class="tabbar" aria-label="Navigasi cepat">
+  <a href="index.html" class="is-active"><svg><use href="#i-home"/></svg>Beranda</a>
+  <a href="index.html#layanan"><svg><use href="#i-grid"/></svg>Layanan</a>
+  <a href="#download" class="tabbar__main" data-download><span><svg><use href="#i-down"/></svg></span>Download</a>
+  <a href="mitra.html"><svg><use href="#i-hand"/></svg>Mitra</a>
+  <a href="tentang.html"><svg><use href="#i-info"/></svg>Tentang</a>
+</nav>
+
+<div class="modal" id="iosModal" hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="iosTitle">
+    <img src="assets/bear-girl.webp" alt="" width="120" height="120" />
+    <h3 id="iosTitle">Versi iPhone segera hadir!</h3>
+    <p>Dubidu untuk iOS sedang kami siapkan. Sementara itu, kamu bisa memakai Dubidu di perangkat Android.</p>
+    <button class="btn btn--primary" id="iosClose">Oke, mengerti</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
