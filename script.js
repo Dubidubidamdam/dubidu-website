@@ -3,7 +3,7 @@
    ============================================================ */
 const CONFIG = {
   // Link download Android: link Play Store, atau link langsung file .apk
-  androidUrl: 'https://github.com/joceline-sudigdo/Dubidu/releases/tag/finalist-release',
+  androidUrl: 'https://dubiduedu.itch.io/dubidu',
   // Isi link App Store kalau versi iOS sudah rilis (biarkan '' kalau belum)
   iosUrl: '',
   // Link Instagram Dubidu (biarkan '' untuk menyembunyikan ikonnya)

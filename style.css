@@ -187,7 +187,7 @@ p { margin: 0 0 1em; }
 @keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
 
 /* ---------- Stats bar ---------- */
-.stats { position: relative; z-index: 5; margin-top: -78px; }
+.stats { position: relative; z-index: 5; margin-top: 32px; }
 .stats__card { display: grid; grid-template-columns: repeat(4, 1fr); background: #fff; border-radius: var(--r-xl); box-shadow: var(--shadow-lg); border: 1px solid var(--border); padding: 30px 12px; }
 .stat { text-align: center; padding: 0 16px; }
 .stat + .stat { border-left: 1px solid var(--border); }
@@ -530,7 +530,7 @@ p { margin: 0 0 1em; }
   .qr-row { display: none; }
   .stores { margin-top: 20px; }
 
-  .stats { margin-top: -90px; }
+  .stats { margin-top: 24px; }
   .stats__card { padding: 22px 6px; border-radius: var(--r-lg); }
   .stat { padding: 0 8px; }
   .stat span { font-size: .82rem; }
@@ -581,3 +581,6 @@ p { margin: 0 0 1em; }
 .fact p { margin: 0; color: var(--text-2); font-size: .95rem; line-height: 1.5; }
 .fact small { display: block; margin-top: 4px; font-size: .78rem; opacity: .8; }
 @media (max-width: 560px) { .fact { flex-direction: column; align-items: flex-start; gap: 8px; } }
+
+/* screenshot aplikasi asli di mockup HP */
+.phone__screen img.shot { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
