@@ -7,7 +7,7 @@ const CONFIG = {
   // Isi link App Store kalau versi iOS sudah rilis (biarkan '' kalau belum)
   iosUrl: '',
   // Link Instagram Dubidu (biarkan '' untuk menyembunyikan ikonnya)
-  instagramUrl: '',
+  instagramUrl: 'https://www.instagram.com/dubidu.edu/',
   // Jeda pergantian slide hero (milidetik)
   slideInterval: 6000,
 };
